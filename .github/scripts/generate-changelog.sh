@@ -44,7 +44,7 @@ LATEST_TAG=$(git describe --tags --abbrev=0 2>/dev/null || echo "")
 # Start changelog file
 echo "# 🚀 Release v${NEW_VERSION}" > changelog.md
 echo "" >> changelog.md
-echo "## What's Changed 🌟" >> changelog.md
+echo "## What's Changed 🌟" >> stop
 echo "" >> changelog.md
 
 if [ -z "$LATEST_TAG" ]; then
